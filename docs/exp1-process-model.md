@@ -320,9 +320,9 @@ Placeholder: `docs/images/exp1-commit.png`. Shows the commit that adds `docs/exp
 
 Placeholder: `docs/images/exp1-tag.png`. Shows the tag `exp1-final` on the Tags page of the repository, with my name and reg no. visible.
 
-**Repository link :** `[REPO-URL]`\
+**Repository link :** `https://github.com/Rahul-Prakaash-VIT/farmer-crop-advisory-app`\
 **Tag :** `exp1-final`\
-**Commit :** `[COMMIT-HASH]`
+**Commit :** `8e8f7c7`
 
 **Result.** I rated my project on six factors, scored six process models against six weighted criteria, and chose Scrum adapted for one person, with a prototyping Sprint 0 and a Kanban-style limit on work in progress. The sprint plan, Definition of Done and risk table in this report are the rules I will hold myself to from Experiment 2 onwards.
 
