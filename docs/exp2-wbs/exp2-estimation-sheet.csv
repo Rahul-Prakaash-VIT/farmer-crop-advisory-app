@@ -1,0 +1,44 @@
+"Name: Rahul Prakaash V, Reg No: 24BCE0135",,,,,,,,
+"BCSE301P Exp 2: COCOMO and PERT sheet, Farmer Crop Advisory and Market Price App",,,,,,,,
+,,,,,,,,
+Basic COCOMO (organic mode),,,Component,Estimated LOC,,,,
+KLOC,=SUM(E5:E13)/1000,,Accounts and profiles,550,,,,
+Effort E (person-months),=2.4*B5^1.05,,Advisories,800,,,,
+Duration D (months),=2.5*B6^0.38,,Market prices and alerts,700,,,,
+Average staff,=B6/B7,,Farmer questions to experts,350,,,,
+Assumed cost per person-month (Rs),40000,,Language and low-bandwidth layer,600,,,,
+COCOMO cost (Rs),=B6*B9,,Notifications and SMS,400,,,,
+Hours per person-month,152,,Administration,450,,,,
+Bottom-up effort (person-months),=H39/B11,,External data integration,550,,,,
+Bottom-up cost (Rs),=B12*B9,,Deployment scripts and configuration,200,,,,
+Hours per plan day,4,,Total LOC,=SUM(E5:E13),,,,
+,,,,,,,,
+ID,Work package,O (days),M (days),P (days),Te (days),Sigma (days),Hours,Variance
+1.1,Registration and OTP login,3,5,9,=(C17+4*D17+E17)/6,=(E17-C17)/6,=F17*$B$14,=G17^2
+1.2,Crop and region profile,2,3,5,=(C18+4*D18+E18)/6,=(E18-C18)/6,=F18*$B$14,=G18^2
+2.1,Advisory drafts in two languages,3,4,8,=(C19+4*D19+E19)/6,=(E19-C19)/6,=F19*$B$14,=G19^2
+2.2,Review and publish workflow,2,3,6,=(C20+4*D20+E20)/6,=(E20-C20)/6,=F20*$B$14,=G20^2
+2.3,Advisory feed with weather,2,3,6,=(C21+4*D21+E21)/6,=(E21-C21)/6,=F21*$B$14,=G21^2
+3.1,Price viewing API,2,3,5,=(C22+4*D22+E22)/6,=(E22-C22)/6,=F22*$B$14,=G22^2
+3.2,Price alert engine,3,4,8,=(C23+4*D23+E23)/6,=(E23-C23)/6,=F23*$B$14,=G23^2
+4.1,Ask a question,1,2,4,=(C24+4*D24+E24)/6,=(E24-C24)/6,=F24*$B$14,=G24^2
+4.2,Expert answer queue,2,3,5,=(C25+4*D25+E25)/6,=(E25-C25)/6,=F25*$B$14,=G25^2
+5.1,Translation store and English fallback,2,3,6,=(C26+4*D26+E26)/6,=(E26-C26)/6,=F26*$B$14,=G26^2
+5.2,"Lean responses, caching and text-first pages",3,5,10,=(C27+4*D27+E27)/6,=(E27-C27)/6,=F27*$B$14,=G27^2
+6.1,SMS gateway adapter and delivery status,2,4,9,=(C28+4*D28+E28)/6,=(E28-C28)/6,=F28*$B$14,=G28^2
+6.2,SMS templates within 70 Unicode characters,1,2,4,=(C29+4*D29+E29)/6,=(E29-C29)/6,=F29*$B$14,=G29^2
+7.1,Users and roles,2,3,5,=(C30+4*D30+E30)/6,=(E30-C30)/6,=F30*$B$14,=G30^2
+7.2,"Crops, regions and languages lists",1,2,4,=(C31+4*D31+E31)/6,=(E31-C31)/6,=F31*$B$14,=G31^2
+8.1,Market data adapter with stub and cache,3,5,12,=(C32+4*D32+E32)/6,=(E32-C32)/6,=F32*$B$14,=G32^2
+8.2,Weather adapter,2,3,7,=(C33+4*D33+E33)/6,=(E33-C33)/6,=F33*$B$14,=G33^2
+9.1,"Sprint 0: mock-ups, API contract, schema draft",3,4,7,=(C34+4*D34+E34)/6,=(E34-C34)/6,=F34*$B$14,=G34^2
+9.2,Design documents for Exp 2 to 8 and 10,8,11,16,=(C35+4*D35+E35)/6,=(E35-C35)/6,=F35*$B$14,=G35^2
+9.3,Test plan and system testing (Exp 9),4,6,10,=(C36+4*D36+E36)/6,=(E36-C36)/6,=F36*$B$14,=G36^2
+9.4,"Sprint planning, reviews, retros and logs",3,4,6,=(C37+4*D37+E37)/6,=(E37-C37)/6,=F37*$B$14,=G37^2
+9.5,"Cloud deployment, CI and release tags",2,3,6,=(C38+4*D38+E38)/6,=(E38-C38)/6,=F38*$B$14,=G38^2
+Total,,,,,=SUM(F17:F38),=SQRT(I39),=SUM(H17:H38),=SUM(I17:I38)
+,,,,,,,,
+Target finish (plan days),95,,,,,,,
+z value,=(B41-F39)/G39,,,,,,,
+Chance of finishing by the target,=NORMSDIST(B42),,,,,,,
+,,,,,,,,
