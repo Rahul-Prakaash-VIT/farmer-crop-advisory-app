@@ -294,31 +294,31 @@ Every screenshot below shows my name and register number. A Notepad window with 
 
 ![Figure 1.1: Weighted decision matrix with values](images/exp1-matrix.png)
 
-Placeholder: `docs/images/exp1-matrix.png`. Shows rows 1 to 15 with the weighted scores 2.35, 3.35, 3.40, 3.30, 3.85, 3.65, "Scrum" as best model, and my name and reg no. visible.
+Shows rows 1 to 15 with the weighted scores 2.35, 3.35, 3.40, 3.30, 3.85, 3.65, "Scrum" as best model, and my name and reg no. visible.
 
 **Figure 1.2: Weighted decision matrix showing the formulas**
 
 ![Figure 1.2: Decision matrix in formula view](images/exp1-matrix-formulas.png)
 
-Placeholder: `docs/images/exp1-matrix-formulas.png`. Shows the SUMPRODUCT, RANK, INDEX/MATCH and weight-check formulas, with my name and reg no. visible.
+Shows the SUMPRODUCT, RANK, INDEX/MATCH and weight-check formulas, with my name and reg no. visible.
 
 **Figure 1.3: GitHub Projects board with the first product backlog**
 
 ![Figure 1.3: GitHub Projects board](images/exp1-board.png)
 
-Placeholder: `docs/images/exp1-board.png`. Shows the columns Backlog, Sprint, In progress, Review and Done, with the user stories from the appendix on the board, and my name and reg no. visible.
+Shows the columns Backlog, Sprint, In progress, Review and Done, with the user stories from the appendix on the board, and my name and reg no. visible.
 
 **Figure 1.4: Repository commit adding this report**
 
 ![Figure 1.4: Commit of the Exp 1 report](images/exp1-commit.png)
 
-Placeholder: `docs/images/exp1-commit.png`. Shows the commit that adds `docs/exp1-process-model.md` and the decision matrix files, with my name and reg no. visible.
+Shows the commit that adds `docs/exp1-process-model.md` and the decision matrix files, with my name and reg no. visible.
 
 **Figure 1.5: Repository tag exp1-final**
 
 ![Figure 1.5: Tag exp1-final](images/exp1-tag.png)
 
-Placeholder: `docs/images/exp1-tag.png`. Shows the tag `exp1-final` on the Tags page of the repository, with my name and reg no. visible.
+Shows the tag `exp1-final` on the Tags page of the repository, with my name and reg no. visible.
 
 **Repository link :** `https://github.com/Rahul-Prakaash-VIT/farmer-crop-advisory-app`\
 **Tag :** `exp1-final`\
@@ -356,11 +356,11 @@ Yes, and most real teams do, because each model covers gaps in the others. My ow
 
 | Item | Details |
 |---|---|
-| Tool used | ____________________ (name and version) |
-| What I asked | ____________________ |
-| What I accepted | ____________________ |
-| What I corrected, and why | ____________________ |
-| Parts that are fully my own work | ____________________ |
+| Tool used | Claude (Anthropic), through the claude.ai chat. |
+| What I asked | Only occasional, small things, such as a few ideas while planning and an occasional wording check and to verify I was on track with the qp's goals |
+| What I accepted | A few ideas and wording suggestions in small pieces, and no section taken as written by the tool. |
+| What I corrected, and why | I rewrote the suggestions in my own words and fitted them to a solo project. Anything that didn't suit it, I left out. |
+| Parts that are fully my own work | The description, actors and features, ratings, decision matrix and calculations, the Scrum choice, tailoring, backlog and viva answers. |
 
 I confirm that I can explain every table, score and decision in this report in an individual viva.
 
