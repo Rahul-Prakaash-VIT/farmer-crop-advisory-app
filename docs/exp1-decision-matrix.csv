@@ -1,0 +1,15 @@
+"Name: Rahul Prakaash V, Reg No: 24BCE0135",,,,,,,
+"BCSE301P Exp 1: Weighted decision matrix, Farmer Crop Advisory and Market Price App",,,,,,,
+,,,,,,,
+Criterion,Weight,Waterfall,Incremental,Prototyping,Spiral,Scrum,Kanban
+C1. Handles changing requirements,20,1,3,4,4,5,5
+C2. Early working release,15,1,4,2,2,5,4
+C3. Supports user feedback (proxy users),15,1,3,5,3,4,3
+C4. Risk control,15,2,3,3,5,4,2
+C5. Fit for a solo developer,20,4,4,4,2,3,5
+C6. Documentation and traceability,15,5,3,2,4,2,2
+Total weight,=SUM(B5:B10),,,,,,
+Weighted score (out of 5),,"=SUMPRODUCT($B$5:$B$10,C5:C10)/100","=SUMPRODUCT($B$5:$B$10,D5:D10)/100","=SUMPRODUCT($B$5:$B$10,E5:E10)/100","=SUMPRODUCT($B$5:$B$10,F5:F10)/100","=SUMPRODUCT($B$5:$B$10,G5:G10)/100","=SUMPRODUCT($B$5:$B$10,H5:H10)/100"
+Rank,,"=RANK(C12,$C$12:$H$12)","=RANK(D12,$C$12:$H$12)","=RANK(E12,$C$12:$H$12)","=RANK(F12,$C$12:$H$12)","=RANK(G12,$C$12:$H$12)","=RANK(H12,$C$12:$H$12)"
+Best model,"=INDEX($C$4:$H$4,MATCH(MAX($C$12:$H$12),$C$12:$H$12,0))",,,,,,
+Weight check,"=IF(B11=100,""Weights OK"",""Weights must add up to 100"")",,,,,,

@@ -1,0 +1,4 @@
+incoming/
+~$*.docx
+.~lock*
+__pycache__/
